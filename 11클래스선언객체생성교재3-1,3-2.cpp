@@ -11,7 +11,7 @@ public:
    }
 };
 
-class Rec{
+class Rec{     // 교재 3-2
 public:
    int width;
    int height;
