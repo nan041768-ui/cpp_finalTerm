@@ -1,4 +1,4 @@
-#inlcude <iostream>
+#include <iostream>
 using namespace std;
 
 // 접근지정자 설명하고 예제 작성
@@ -6,6 +6,7 @@ using namespace std;
 int main(){
 
    
+
 
 
    return 0;
